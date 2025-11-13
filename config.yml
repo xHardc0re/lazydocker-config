@@ -18,7 +18,7 @@ gui:
   sidePanelWidth: 0.333
   # Determines whether we show the bottom line (the one containing keybinding
   # info and the status of the app).
-  showBottomLine: true
+  showBottomLine: false
   # When true, increases vertical space used by focused side panel,
   # creating an accordion effect
   expandFocusedSidePanel: false
@@ -55,9 +55,9 @@ oS:
   openLinkCommand: open {{link}}
 stats:
   graphs:
-    - caption: CPU (%)
+    - caption: CPU
       statPath: DerivedStats.CPUPercentage
       color: green
-    - caption: Memory (%)
+    - caption: Memory
       statPath: DerivedStats.MemoryPercentage
       color: green
