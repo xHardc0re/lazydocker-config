@@ -57,7 +57,7 @@ stats:
   graphs:
     - caption: CPU (%)
       statPath: DerivedStats.CPUPercentage
-      color: red
+      color: green
     - caption: Memory (%)
       statPath: DerivedStats.MemoryPercentage
       color: green
